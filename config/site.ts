@@ -46,7 +46,7 @@ export const siteConfig = {
       "Mechanical pain assessment and consultation specialist",
       ],
       shortBio:
-        "Dr. Syed Mahamud Ali is an experienced physiotherapist with advanced training in orthopedic, neurological, and myofascial therapy. Holding academic credentials from the University of Dhaka and a Postgraduate Diploma in Exercise Physiology (BKSP), he delivers evidence-based, personalized treatment plans designed to help patients manage pain, restore function, and enhance their overall quality of life.",
+        "Dr. Syed Mahamud Ali is an experienced and dedicated physiotherapist specializing in sports physiotherapy, with advanced training in musculoskeletal, neurological, and orthopedic therapy. Guided by evidence and tailored to each individual, he listens with care, assesses with precision, and treats with purpose to ease pain, restore function, and renew quality of life—helping every patient move with greater comfort, confidence, and dignity. He earned his Bachelor of Physiotherapy (BPT) from the University of Dhaka in 2019, followed by a Postgraduate Diploma (PGD) in Exercise Physiology from BKSP in 2022, and is currently pursuing Part 1 of the Master of Physiotherapy (MPT) programme (2025–26 session) at the Bangladesh Health Professions Institute (BHPI), the University of Dhaka-affiliated academic institute of the Centre for the Rehabilitation of the Paralysed (CRP) in Savar.",
       social: {
         linkedin: "https://www.linkedin.com/in/dr-syed-mahamud-ali-pt-4089802b3/",
         facebook: "https://www.facebook.com/dr.syed.mahamud.ali",

@@ -11,11 +11,11 @@ export const siteConfig = {
     fullName: "Dr. Syed Mahamud Ali (PT)",
     registrationNo: "GM–1806",
     qualifications: [
+      "MPT (Master of Physiotherapy), Part 1 (Pursuing), University of Dhaka",
       "BPT (Bachelor of Physiotherapy), Medical Faculty, University of Dhaka",
       "Postgraduate Diploma Exercise Physiology (BKSP)",
       "Specialized training in orthopedic & myofascial therapy",
       "Mechanical pain assessment and consultation specialist",
-      "Former physiotherapy consultant at American Universal Health Care Inc.",
     ],
     shortBio:
       "Dr. Syed Mahamud Ali is an experienced physiotherapist with advanced training in orthopedic, neurological, and myofascial therapy. Holding academic credentials from the University of Dhaka and a Postgraduate Diploma in Exercise Physiology (BKSP), he delivers evidence-based, personalized treatment plans designed to help patients manage pain, restore function, and enhance their overall quality of life.",
@@ -39,11 +39,11 @@ export const siteConfig = {
       registrationNo: "GM–1806",
       image: "/Dr. Syed Mahamud Ali (PT).jpeg",
       qualifications: [
-        "BPT (Bachelor of Physiotherapy), Medical Faculty, University of Dhaka",
-        "Postgraduate Diploma Exercise Physiology (BKSP)",
-        "Specialized training in orthopedic & myofascial therapy",
-        "Mechanical pain assessment and consultation specialist",
-        "Former physiotherapy consultant at American Universal Health Care Inc.",
+      "MPT (Master of Physiotherapy), Part 1 (Pursuing), University of Dhaka",
+      "BPT (Bachelor of Physiotherapy), Medical Faculty, University of Dhaka",
+      "Postgraduate Diploma Exercise Physiology (BKSP)",
+      "Specialized training in orthopedic & myofascial therapy",
+      "Mechanical pain assessment and consultation specialist",
       ],
       shortBio:
         "Dr. Syed Mahamud Ali is an experienced physiotherapist with advanced training in orthopedic, neurological, and myofascial therapy. Holding academic credentials from the University of Dhaka and a Postgraduate Diploma in Exercise Physiology (BKSP), he delivers evidence-based, personalized treatment plans designed to help patients manage pain, restore function, and enhance their overall quality of life.",
